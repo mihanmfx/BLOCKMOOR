@@ -1,0 +1,23 @@
+IMPORT THESE LICENSED 3D ASSETS TO ACHIEVE THE INTENDED REALISTIC LOOK
+
+Vehicles:
+- Detailed sports car body mesh, interior, glass, lights and four wheel meshes
+- Motorcycle body, wheels, handlebar and rider rig
+- SUV, bus, truck and other vehicles as later additions
+
+People:
+- Humanoid characters with correct humanoid rigs
+- Idle, walk, run, talk and interaction animation clips
+- LOD meshes and materials for mobile performance
+
+Buildings:
+- Kerala house modular kit (walls, doors, windows, roofs, balconies)
+- Shops, apartments, schools, hospitals and city buildings
+- PBR materials: albedo, normal, metallic/smoothness, occlusion
+
+Environment:
+- Roads, sidewalks, bridges, street lights, signs, trees and plants
+- Terrain textures and sky/lighting setup
+
+Do not use trademarked car logos or commercial assets without the correct license.
+For Android, prefer optimized meshes, baked lighting, texture atlases and LODs.

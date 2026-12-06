@@ -1,10 +1,9 @@
 {
   "dependencies": {
     "com.unity.ai.navigation": "2.0.6",
+    "com.unity.inputsystem": "1.11.2",
     "com.unity.netcode.gameobjects": "2.2.0",
     "com.unity.transport": "2.2.1",
-    "com.unity.inputsystem": "1.11.2",
-    "com.unity.modules.physics": "1.0.0",
-    "com.unity.modules.ai": "1.0.0"
+    "com.unity.render-pipelines.universal": "17.0.3"
   }
 }
